@@ -1,0 +1,51 @@
+body{
+    background-color: black;
+    font-family: Arial;
+}
+table{
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 15px;
+    margin: auto;
+}
+th{
+    border: 1px solid black;
+    padding: 10px;
+}
+th:hover{
+    background-color: red;
+    transition: 0.3s ease;
+    color: white;
+    border-radius: 10px;
+}
+th:not(:hover){
+    transition: 0.3s ease;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+a:hover{
+    color: white;
+}
+h1{
+    color: white;
+}
+ul{
+    color: white;
+}
+#alisson{
+    background-color: red;
+}
+#nogueira{
+    background-color: purple;
+}
+#sobrinho{
+    background-color: rgb(104, 104, 104);
+}
+#daniela{
+    background-color: green;
+}
+.lista{
+    margin-left: 130px;
+}

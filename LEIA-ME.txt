@@ -1,0 +1,5 @@
+1) Quais são as cores do padrão RGB e CMYK?
+R: RGB - Vermelho, Verde e Azul; CMYK - Ciano, Magenta, Amarelo e Preto.
+
+2) Oque é um Pixel?
+R: É um ponto de luz na tela, a tela é preenchida por vários pontos de luz(pixels).
